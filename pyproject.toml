@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "catia-sheet-metal-engineering-mcp"
+version = "0.1.0"
+description = "AI-powered MCP server for CATIA V5 automotive sheet metal engineering."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "mcp>=1.20,<2",
+  "pydantic>=2.10,<3",
+  "pywin32>=306; platform_system == 'Windows'",
+]
+keywords = ["catia", "mcp", "cad", "sheet-metal", "automotive", "engineering", "automation"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Operating System :: Microsoft :: Windows",
+]
+
+[project.scripts]
+catia-sheet-metal-mcp = "catia_sheet_metal_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

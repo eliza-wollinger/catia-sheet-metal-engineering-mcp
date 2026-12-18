@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "catia-sheet-metal-engineering": {
+      "command": "C:\\Users\\YOUR_USER\\catia-sheet-metal-engineering-mcp\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "catia_sheet_metal_mcp"],
+      "env": {"CATIA_ENABLE_WRITES": "0"}
+    }
+  }
+}
